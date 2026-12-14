@@ -1,0 +1,49 @@
+pr9948	type-only strict chore	chore: make the desktop-client style, markdown, rule, schedule, and version helpers strict
+pr9949	type-only strict chore	chore: make the desktop-client live and paged queries strict
+pr9950	type-only strict chore	chore: make the desktop-client edit, focus, and request hooks strict
+pr9904	no browser-app files	Remove the checklist from the PR template
+pr9908	no browser-app files	[AI] fix(e2e): dismiss the schedule calendar after focus returns
+pr9901	no browser-app files	fix(enablebanking): fall back when booking_date is 1970-01-01
+pr9898	type-only strict chore	chore: make the loot-core rule indexer and snapshot test helpers strict
+pr9885	type-only strict chore	chore: make the AQL query runner, migration CLI and async storage mock strict
+pr9861	no browser-app files	add CLI commands for budget automations
+pr9799	no browser-app files	Show Netlify previews as GitHub deployments
+pr9868	type-only strict chore	chore: make the loot-core database update, sync repair and Actual importer strict
+pr9857	no browser-app files	Reject new budget file IDs that differ from an existing one only by case
+pr9797	no browser-app files	Add an Android app launch test and run the iOS one on Depot
+pr9790	no browser-app files	Fix the Android app not connecting to self-hosted servers that use a user-installed certificate authority
+pr9843	type-only strict chore	chore: make the loot-core sync server mock and five tests strict
+pr9834	no browser-app files	Only lock the mobile apps after two minutes in the background
+pr9777	no browser-app files	Fix Enable Banking balance selection when CLAV is missing
+pr9801	type-only strict chore	chore: make the spreadsheet graph, QIF parser and test message helper strict
+pr9817	no browser-app files	Tighten the CodeRabbit rule for the DB migrations label
+pr9804	no browser-app files	fix the flaky desktop onboarding screenshot test
+pr9773	no browser-app files	Combine the store publish workflows into one
+pr9771	no browser-app files	Publish iOS App Store listing under the en-GB locale
+pr9752	type-only strict chore	chore: make loot-core path helpers and budget import entry point strict
+pr9759	no browser-app files	skip the PR description check on PRs opened before the current template
+pr9749	no browser-app files	Fix Enable Banking sync failing when the bank rejects the requested transaction period
+pr9748	no browser-app files	Fix iOS app not connecting to a self-signed https server on localhost
+pr9725	type-only strict chore	chore: make four loot-core server utilities pass the strict TypeScript check
+pr9743	no browser-app files	Change Android app name to be shorter
+pr9702	no browser-app files	[AI] fix(enablebanking): extract payee from remittance information for ING Direct Italy
+pr9701	no browser-app files	chore: migrate the sync-server plugin CORS proxy to TypeScript
+pr9714	no browser-app files	Migrate the sync-server test setup and SimpleFIN tests to TypeScript
+pr9713	no browser-app files	Publish Google Play listing with stable releases
+pr9712	no browser-app files	Migrate the sync-server files service tests to TypeScript
+pr9710	no browser-app files	Fix the role not being saved when adding a user
+pr9709	no browser-app files	Migrate the sync-server admin endpoints to TypeScript
+pr9704	no browser-app files	[AI] Upload Android releases to Google Play
+pr9707	no browser-app files	Migrate the sync-server SimpleFIN endpoints to TypeScript
+pr9703	no browser-app files	Migrate the sync-server Pluggy.ai endpoints to TypeScript
+pr9695	no browser-app files	[AI] Make the iOS edge swipe go back on every screen
+pr9690	no browser-app files	Fix flaky automatic budget range end-to-end test
+pr9693	no browser-app files	Potential fix for code scanning alert no. 647: Uncontrolled command line
+pr9691	no browser-app files	Migrate the sync-server Pluggy.ai service to TypeScript
+pr9647	no browser-app files	chore: migrate the sync-server secrets endpoints to TypeScript
+pr9686	no browser-app files	Migrate the sync-server command-line entry point to TypeScript
+pr9683	no browser-app files	Migrate the sync-server database migrations to TypeScript
+pr9685	no browser-app files	Migrate the sync-server secrets service to TypeScript
+pr9638	no browser-app files	Fix linking ING Direct Italy accounts through GoCardless
+pr9653	no browser-app files	[AI] Migrate the sync-server message sync module to TypeScript
+pr9652	no browser-app files	[AI] Migrate the sync-server migration, password and OpenID scripts to TypeScript

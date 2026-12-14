@@ -1,0 +1,105 @@
+pr9421	9421	d008ef94cf275a96b6bcab13a697a1fbf167a8f9	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	[AI] fix(schedules): don't let the isapprox match window hide due/missed daily occurrences
+pr9945	9945	acaf64e04dd415983c0b1f41ef234e29d5c7e1c5	4badba05b7e54c19ebd3c5f48f103f73a6f2b7a4	Fix percentage split rules leaving a cent unassigned
+pr9923	9923	ffcd266491670c89f166cde298775d4de5c73ce7	1713f9c78cce7164ad62bca3904442d73d54363f	make the redesigned sidebar the default and remove the classic sidebar
+pr9933	9933	5c5dc04a4400d136ea8f2fcb6ac2d96c35a2ce4e	ffcd266491670c89f166cde298775d4de5c73ce7	Fix Enable Banking linking behind proxies that close long requests
+pr9879	9879	a2a764788e0c24718fdfa9c9847d9e213291c39a	5c5dc04a4400d136ea8f2fcb6ac2d96c35a2ce4e	make budget automations the default for goal templates
+pr9914	9914	b1bbf13097cc0343c972be4696dfd25788dae54b	a2a764788e0c24718fdfa9c9847d9e213291c39a	Add number size options to summary cards
+pr9160	9160	6239a64720d9b063837760aa98707e42a64a4d3a	b1bbf13097cc0343c972be4696dfd25788dae54b	[AI] Add click-to-filter and in/out/net totals to the Sankey report
+pr9922	9922	daa0f8aae146de20d8a8448007fb92317dc0c63e	6239a64720d9b063837760aa98707e42a64a4d3a	work out the secondary sidebar text colours from the theme's sidebar colours
+pr9847	9847	10a8b3486f73d46021ffda6a24bd581c5e70a8d5	1b0e34c24120cf47209026caf62e2427bc00f1f1	add account groups to the mobile accounts page
+pr9909	9909	5359007d5bbfee60a99d88be3681a3d8fdffd857	cfd6f1b8d3b6f906b2909ee17ddbdfc334c078f5	Fix keyboard focus in the storage recovery dialog
+pr9869	9869	99a23d6d1577a132927cb1f2f735e4241f0690f5	5359007d5bbfee60a99d88be3681a3d8fdffd857	Fix filters, rules and schedules with a text condition that starts with `$` or `:`
+pr9813	9813	4b866927048a3c709cb7960fc15f7874f356e130	647cc1533bf4b1f055a9e506e7d467c410b1d904	Allow trusting self-signed server certificates in the desktop app
+pr9895	9895	c2c60b04dd93410f10f33a6c41bb80be322f69e5	4b866927048a3c709cb7960fc15f7874f356e130	®️ Fix local budgets not being offered to register with the server
+pr9894	9894	44146e8124454362f589a9dcb8d03440f7bb8e30	cb9c74eb9fc669f016c5c68d03834cbaf6e7a5cd	:electron: Move the Load backup option to the Data settings
+pr9848	9848	24ee5be914b1dad1fafdf66bac9e6f813e058e87	44146e8124454362f589a9dcb8d03440f7bb8e30	redesign the mobile accounts page as full-width rows
+pr9878	9878	2a58761f6c154f7fefc2b4d1a575edd0f84857f2	24ee5be914b1dad1fafdf66bac9e6f813e058e87	Warn when a budget's sync history has grown large
+pr9236	9236	cb1bfe07344e8d8f7e537be594b85ce5d76080f6	2a58761f6c154f7fefc2b4d1a575edd0f84857f2	feat: implement regex formulas
+pr9884	9884	ad465d54ed7cf01b015db23d688603b6dd1ba3ce	cb1bfe07344e8d8f7e537be594b85ce5d76080f6	Use native Android haptic effects
+pr9856	9856	e49700921114bc417263d848c907b7fc2d02b93a	ad465d54ed7cf01b015db23d688603b6dd1ba3ce	Use the mobile calculator in the rule and budget automation editors
+pr9886	9886	f8c4520d361a67dba4ae502c8c4ddc1dc3438c4c	e49700921114bc417263d848c907b7fc2d02b93a	Await month-average budget calculations in set6MonthAvg and set12MonthAvg
+pr9888	9888	01bb09e292aa9fb265d517ae030126f6d9a0e89b	f8c4520d361a67dba4ae502c8c4ddc1dc3438c4c	Fix negative amount transaction search never matching
+pr9858	9858	53688cb651a9a3e34526b9bc3e4e2dad0888c12e	01bb09e292aa9fb265d517ae030126f6d9a0e89b	Sort the schedules table by clicking its column headers
+pr9877	9877	fe44d0ec502bf258986cb53a15edb51ff6245b38	392e63ee5e781f371046fa23ee345d18357de960	Fix mobile header buttons covered on the iPhone Duo and toasts sitting too high
+pr9782	9782	b7369ffae29dd78f7902a79bc597de47cd61b489	e76d7a2e2f4353c0702e794a36370fc8284d3703	[AI] Keep the X axis on dashboard chart cards from crowding out the chart
+pr9862	9862	73671740945678b668189825de5e5853dcd2e27a	b7369ffae29dd78f7902a79bc597de47cd61b489	add API methods for budget automations
+pr9873	9873	dc7a8a123f3559dd8eb379976cd5022d2e664b4c	73671740945678b668189825de5e5853dcd2e27a	:chart_with_upwards_trend: Promote the Monte Carlo Analysis report to a stable feature
+pr9225	9225	df5515fa846e2a124934c637c617d557ee07b242	eebb7554a8ed09882c8323e09551d8edcaefd2e7	[AI] Clamp monthly schedule day-of-month to the last day of short months
+pr9872	9872	34fd89661c99cc81747883f3fb4659f43516cae3	df5515fa846e2a124934c637c617d557ee07b242	:chart_with_upwards_trend: Monte Carlo: e2e and screenshot tests, safer loading of saved plans
+pr9821	9821	38c60ce8b048033102520ce3a73d4b480ae9ea5c	a489ead8a01704c31ecb315f7118caa3df68b803	fix: guard null displayName/role when filtering the User Directory
+pr9855	9855	dff38379a67656f77bbd36adb255bf80c5485a68	856bf7fdb1767ebb6eb3060d1d2e4ca14f6b611c	Move isElectron check into the shared platform module
+pr9793	9793	ffa10962ad9d9b2777370edf6d5d02b354e2f642	922a92e56890af3f2ed182b7a303782903d37013	Allow trusting self-signed server certificates on mobile
+pr9852	9852	3967dbbcf3f6aaf0732fd437d37c51e1b3f37ce7	395f9756a736949bf03b1687fd5bbd691fbfa757	Fix schedule templates budgeting 0 in the due month when a payment from before the schedule's start is linked
+pr9798	9798	2fce0cac69439fcd2d6b3f2a8338ce4c8c09fdc9	3967dbbcf3f6aaf0732fd437d37c51e1b3f37ce7	create account groups from the redesigned sidebar
+pr9846	9846	fe34284882eb7a5e6255df87e246ddc3fbac8598	2fce0cac69439fcd2d6b3f2a8338ce4c8c09fdc9	Bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory
+pr9844	9844	9c3bb4e43f49fd145ace848cf59780db8692e644	fe34284882eb7a5e6255df87e246ddc3fbac8598	:chart_with_upwards_trend: Monte carlo: fix rounding issue
+pr9833	9833	02f1f724a8e6513bce9eaac0963de2d2b39b19ec	9c3bb4e43f49fd145ace848cf59780db8692e644	Replace i18next-parser, npm-run-all, jsverify and copyfiles
+pr9840	9840	bf8479b141201262ad93c82cf0ba31ab9399e393	02f1f724a8e6513bce9eaac0963de2d2b39b19ec	fix: skip wide left margin for compact report graphs
+pr9796	9796	9896d7fd82152d0c56e8aeee9dafa37cc5327b12	f3cea55dae9346c5e9a1adb295cc2eb52faccfd8	Open bank files and budget exports in the iOS and Android apps
+pr9826	9826	5951527d090a0119be9e6e9d4b450b91989b7c07	9896d7fd82152d0c56e8aeee9dafa37cc5327b12	💾 OPFS - explain and recover budgets the browser keeps out of reach
+pr9820	9820	77d31e2af5f411982aa27bf340fdda8ffbcb0312	3b397b4073489c9d88de80233990afa68edf11a8	Fix API lookups by name and schedule renames for names that start with $ or :
+pr9745	9745	7adb0316804caf39936849b94a63172052516c58	77d31e2af5f411982aa27bf340fdda8ffbcb0312	[AI] Keep polling GoCardless account linking past 10 minutes and show a notice
+pr9827	9827	e7c032dc707a103c289d111e2849dd54bed08b30	2846b98b4c36b61fe58e4d07b1e7e1ae23d5f1f4	Bump dompurify from 3.4.17 to 3.5.0 in the npm_and_yarn group across 1 directory
+pr9818	9818	d3cb760cd1e12d47b2e9a331c77787fcff831597	e4f18f5d9372da102a7603d158191cbd56731a7c	fix the account register showing no transactions when a whole page is hidden as reconciled
+pr9404	9404	e765982b1a8ff1cd3f8e0823fa6b7df8dc26ed36	d3cb760cd1e12d47b2e9a331c77787fcff831597	fix: keep reports overview height stable while rearranging cards
+pr9768	9768	f9b2da4dceb7cb725b2f99bd27273a43fbec5879	e765982b1a8ff1cd3f8e0823fa6b7df8dc26ed36	keep the balance forecast's today line when it sits on the chart edge
+pr9811	9811	7bbbd5f9a29befba7c22abca0421c81c62d15b69	40dee0fdb7199e2101ecca541610c6e9341ddd1a	Warn when the server password still uses the legacy hash
+pr9805	9805	40dee0fdb7199e2101ecca541610c6e9341ddd1a	fb96c84075fa3ed1dbb6209615e38f68741aec50	allow clicking adjacent month days in the date picker
+pr9808	9808	d02d25cb0d96ce19da52b2adaaa9c98c75fa8e53	ae9709ed4427d602589753190e36f7fbdc560dec	fix escape in the tag colour picker discarding the new tag
+pr9807	9807	ae9709ed4427d602589753190e36f7fbdc560dec	068222f51e5bbfbe281524b904654626a28ee6c1	fix report pages loading forever when opened without a widget id
+pr9792	9792	2b6908079ef4f60ae948763ae038649406c70df2	d02d25cb0d96ce19da52b2adaaa9c98c75fa8e53	Strengthen end-to-end encryption key derivation
+pr9806	9806	3ef9b06b19cbefc8d565de9f0c8724c0160c457f	2b6908079ef4f60ae948763ae038649406c70df2	fix live formula queries showing a stale range in the query editor
+pr9698	9698	de11be7a2533cd38e23e9bb993066ee30c0aee8e	3ef9b06b19cbefc8d565de9f0c8724c0160c457f	fix(autocomplete): Tab takes the payee highlighted with the arrow keys
+pr9481	9481	9ab36c243329d60b66716e211c053e6ff212613f	de11be7a2533cd38e23e9bb993066ee30c0aee8e	[AI] Import transactions from .xlsx files
+pr9274	9274	5be73c400d6d9ee8df6734abfdb07aa0b6057e0d	9ab36c243329d60b66716e211c053e6ff212613f	💾  OPFS - Phase 5 - Make the new browser storage engine the default
+pr9478	9478	156ac23d04e9bc7a02e763804119c911eaaee366	5be73c400d6d9ee8df6734abfdb07aa0b6057e0d	[AI] Fix CAMT import of entries whose details have no amounts
+pr9451	9451	3b7815a88aa48becbc7699b603405a81e84564ed	156ac23d04e9bc7a02e763804119c911eaaee366	[AI] Fix OFX import of investment statements with one cash transaction
+pr9756	9756	5ceb03c7de5e82698cb710bec71f988ebbfbe3f8	3b7815a88aa48becbc7699b603405a81e84564ed	🎨 dark theme fixes from release testing
+pr9452	9452	796e0bcecc7a6a39c821200e971605092431ac6d	5ceb03c7de5e82698cb710bec71f988ebbfbe3f8	[AI] Fix QIF import of CRLF files with blank lines
+pr9770	9770	9ca0bbbc9d8c69513831f39719e9dc162150534f	796e0bcecc7a6a39c821200e971605092431ac6d	[AI] Fix mobile calculator saving unapplied budget edits and ignoring number format
+pr9766	9766	6ac3ce47f95cee9f5b2f83af4395e7943099b4d5	9ca0bbbc9d8c69513831f39719e9dc162150534f	add an account group filter and rule condition
+pr9779	9779	148b4db09f4de14ca8e1afe451e175f210f89d6e	6ac3ce47f95cee9f5b2f83af4395e7943099b4d5	Center the goal ring on mobile category balances
+pr9778	9778	57cdfbf1277d1a4ff56ff3754b6f314cb24f2f61	148b4db09f4de14ca8e1afe451e175f210f89d6e	tidy spacing and keyboard focus in the redesigned sidebar
+pr9784	9784	30653827b5f4f14ffcef9547d7bf1f693c0994d9	57cdfbf1277d1a4ff56ff3754b6f314cb24f2f61	Fix blurred mobile headers in the iOS PWA
+pr9492	9492	f70ab5d567e3cfd2e03b23c6a7fe6436ae90d0fb	e1d240e92a8f4833c2e4089bd53932867d21544d	[AI] Add budget autofill menu to category groups
+pr9565	9565	96038cd85fc62eac8dae7cd56d51b9d6d71f9e3d	d645e7d6fd356a539b63e45a5a870915a8a15981	Fix split transactions so the distributed amounts add up to the parent
+pr9735	9735	df7b0b2a2cc77b38b2a98bc2fc0c936047c6d2ac	96038cd85fc62eac8dae7cd56d51b9d6d71f9e3d	Align custom report card header with native dashboard cards
+pr9764	9764	490c0cc7574a4f1eb1bf1c5ca6ccd00b36df61a4	df7b0b2a2cc77b38b2a98bc2fc0c936047c6d2ac	fix links, touch tooltips and short-screen scrolling in the redesigned sidebar
+pr9769	9769	a89df960fa623c0051badd27992f52bbfcf669a5	490c0cc7574a4f1eb1bf1c5ca6ccd00b36df61a4	Add context menus to tracking budget rows
+pr9774	9774	3b618b198b2947bf6c2e63a2aed623f24b6d63a2	a89df960fa623c0051badd27992f52bbfcf669a5	Fix DB query types that did not match the selected columns
+pr9623	9623	7427ff5cdc791b3865cf9ed1ae02332e8d5aeedf	3b618b198b2947bf6c2e63a2aed623f24b6d63a2	Add a biometric / passcode app lock to the iOS and Android apps
+pr9772	9772	2c7363e7a49dbe49569bf606a58f12539d670cc4	7427ff5cdc791b3865cf9ed1ae02332e8d5aeedf	Bump the npm_and_yarn group across 1 directory with 2 updates
+pr9765	9765	66b54ec2e3e98fee683aff2c24b440965151480c	2c7363e7a49dbe49569bf606a58f12539d670cc4	Bump the npm_and_yarn group across 1 directory with 2 updates
+pr9758	9758	b8ac38a20afe509618264052ed0298614d21b0f9	6182637aa707af5319f6bc538f2aff4fa6c4b3b1	[AI] Fix the API rejecting the last month of the budget
+pr9665	9665	a2fabdf8ac18ca933a291bc3baaecd672740dc8b	b8ac38a20afe509618264052ed0298614d21b0f9	🔖 (26.12.0)
+pr9751	9751	60b8b86117cccd6de325ae294a07c94d53787158	d875605d3b244e7a277008e172411a95ef780e13	Bump the npm_and_yarn group across 2 directories with 1 update
+pr9747	9747	65b7beca7658bb23c5692e92701b8ce34e6accf3	60b8b86117cccd6de325ae294a07c94d53787158	Use the mobile calculator for covering, holding and starting balances
+pr9651	9651	703d395d2b0aa9a0d443b0f4842304754e67940e	65b7beca7658bb23c5692e92701b8ce34e6accf3	improve: Edit field model
+pr9727	9727	6445bab744e4abfbb5e6facc2ab4261bff8195e0	87c486704c96279ca99399aafd5fa9ac4490d14b	sidebar: make totals stand out from account balances
+pr9662	9662	8801db40d537079af29375deb3820fe94cf44030	e4cdb3f4d2d966e8c21be51bcecceaac72650818	[AI] Close transaction date picker after selection
+pr9746	9746	918340bf45f792c7aa341d038230b4b7f9beeb1d	8801db40d537079af29375deb3820fe94cf44030	Bump webpack-dev-middleware from 7.4.5 to 7.4.6 in the npm_and_yarn group across 1 directory
+pr9732	9732	1bc9afe6c3bc9ebf99ea70598633450fe3bb4bad	7ea8d9a60bff19dac34b9eef16a9953c1516839a	Use the mobile calculator for schedule amounts and budget transfers
+pr9721	9721	a02e1ccc4260b2aa2fd806fac25ccbefdb8e8142	cf7538085db35b860b7c5e16c996d6547c79da09	[AI] Fill mobile calculator amounts in from the cents
+pr9726	9726	5ac4a9cf65e2479e267c7ab15e4691e87bb36006	a02e1ccc4260b2aa2fd806fac25ccbefdb8e8142	🎨 give inputs the same border as buttons
+pr9720	9720	9409bbe3cab0c7ee933e1dc1f9105875d84f5452	567b878139e5e8eda7e78d20e24bccfe00d651a4	Bump yarn to 4.19.0
+pr9717	9717	1579a311e5946807bd64b3a4629531c7407cb6b7	9409bbe3cab0c7ee933e1dc1f9105875d84f5452	🎨 add an info status colour
+pr9677	9677	eea1531ec055cfe9fa3b1d8076f52ca1730d640d	1579a311e5946807bd64b3a4629531c7407cb6b7	🎨 work out status colours from one colour each
+pr9719	9719	e7283a9eca9acc1f278306f5599cbaaa1fa1b5c2	eea1531ec055cfe9fa3b1d8076f52ca1730d640d	Prune old lage cache entries on install
+pr9676	9676	2c0d8237e6a39f037839f8c23445f754ccf58f77	e7283a9eca9acc1f278306f5599cbaaa1fa1b5c2	🎨 point more theme colours at the base colours
+pr9688	9688	3023cbcba58e4e93a215df8b2d593f0d2bbdeffe	a962a9b9ce21dd4d3247a2d3764df7b457e851c2	[AI] Ask for location permission only once in the mobile apps
+pr9694	9694	b9884bb6979d6429c4c5fa7aef7938d419cd2088	3023cbcba58e4e93a215df8b2d593f0d2bbdeffe	Fix app staying offline with a self-signed certificate
+pr9674	9674	9f1281be41ad9ee8f848c37e6a59ee3f47f8da79	ffd4b8b458be8aaf2d9493cb678d5d2ac5f0be75	🎨 add a reference page of every theme variable
+pr9705	9705	2881c29ab6b310d03629f5f3af3d791a7f79122e	b18f866edb4e754be252322116e5c18559ea14a4	Use the month picker for formula timeframe pills
+pr9640	9640	44befd287d7e765ff0ea874f865a8c6cd60319ba	11f57bbc2bca462fab4e6eb3cae38ec6c769dff7	fix lock transactions doing nothing after reconciling a split that doesn't add up
+pr9673	9673	51c4df37a8ae6951b881c7b25122daca7bb8391f	44befd287d7e765ff0ea874f865a8c6cd60319ba	🎨 raise theme colours that miss the contrast targets
+pr9678	9678	bdfe00f03b4d4c03af4fae154f84f88359c3ad78	51c4df37a8ae6951b881c7b25122daca7bb8391f	cache only build outputs in lage
+pr9692	9692	fbee5876fd2afabdf0513b2fac8df900cc267cad	c5b5f5ddd05b5a97e43b17f0c74cf0d27d8dddae	Upgrade oxlint and oxfmt and order same-module type imports
+pr9671	9671	fde48adab61450623ae9a467c3dc983eafacf04e	52c0092bcaa45dcece57c60288e799d0d04968dd	🎨 add base colours for backgrounds, borders and text
+pr9661	9661	c4a4aaa11fbb4df48f42485ce874ec35c2999d09	fde48adab61450623ae9a467c3dc983eafacf04e	[AI] Defer Notes tooltip layout checks until hover
+pr9636	9636	1262d97916fcb62e4eff681ad74f8731e5010ed1	fcb8eaec2d43126538df99a3a48b0944bb6c3174	[AI] Use the month picker for the month date filter
+pr9655	9655	7e24b0004ad4f31529e953fed146833f29a864f3	1262d97916fcb62e4eff681ad74f8731e5010ed1	:bug: Fix rare multitab startup hang
+aa1	-	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	A/A: the newest merged commit against itself
+aa2	-	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	A/A: the newest merged commit against itself
+aa3	-	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	A/A: the newest merged commit against itself
+aa4	-	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	A/A: the newest merged commit against itself
+aa5	-	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	efbf7fdde6ab89994a6acaf0d60352aaf26d6b6c	A/A: the newest merged commit against itself

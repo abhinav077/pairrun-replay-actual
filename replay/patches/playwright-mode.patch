@@ -1,0 +1,9 @@
+diff --git a/packages/loot-core/src/shared/platform.ts b/packages/loot-core/src/shared/platform.ts
+index 63a691b0..ddc4888e 100644
+--- a/packages/loot-core/src/shared/platform.ts
++++ b/packages/loot-core/src/shared/platform.ts
+@@ -12,3 +12,3 @@ export const isPlaywright =
+   typeof navigator !== 'undefined' &&
+-  navigator.userAgent.includes('playwright');
++  true; // pairrun replay: always run in Playwright mode, like upstream's e2e tests
+ 

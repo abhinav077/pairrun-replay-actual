@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json
+#
+# pairrun's settings: https://github.com/abhinav077/pairrun#readme
+#
+# Replay overlay for Actual (actualbudget/actual), copied onto every replayed commit.
+# Actual is local-first: the whole app is a static bundle and its database
+# (SQLite) runs in the browser, so there's no server database, seed or login.
+version: 1
+
+app:
+  build: bash perf/build.sh  # yarn install + browser bundle, no translations
+  start: node perf/serve.mjs  # static server with the COOP/COEP headers; listens on $PORT
+  ready: /
+
+# Each flow starts on the welcome screen and makes the demo budget (perf/actual.ts).
+flows:
+  - perf/budget.spec.ts
+  - perf/accounts.spec.ts
+  - perf/reports.spec.ts
+
+# Warn-only. Measure the noise first (README: "Warn-only, then blocking").
+blocking: off
