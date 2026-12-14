@@ -8,11 +8,9 @@ test('all-accounts', async ({ page }) => {
   const table = page.getByTestId('transaction-table');
   const rows = table.getByTestId('row');
   await test.step('open all accounts', async () => {
-    await page
-      .getByRole('navigation', { name: 'Sidebar' })
-      .getByRole('link', { name: /^Accounts/ })
-      .first()
-      .click();
+    // The sidebar link to /accounts ("All accounts" in the classic sidebar,
+    // "Accounts" in the redesigned one, which became the default mid-window).
+    await page.locator('a[href="/accounts"]').first().click();
     await expect(page).toHaveURL(/\/accounts$/);
     await expect(rows.nth(10)).toBeVisible({ timeout: 30_000 });
   });
