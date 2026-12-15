@@ -1,0 +1,15 @@
+{
+  "id": "pr9862",
+  "pr": "9862",
+  "base": "73671740945678b668189825de5e5853dcd2e27a",
+  "merged": "b7369ffae29dd78f7902a79bc597de47cd61b489",
+  "b": "14fd70e2bf325b1a876970cf1265956d06c18db0",
+  "p": "27b92cd62e25931fe56003b8b5a779bcbd2f04e8",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "49410565819",
+  "attempt": "1",
+  "finished": "2026-12-15T01:31:57Z"
+}

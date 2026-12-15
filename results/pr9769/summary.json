@@ -1,0 +1,15 @@
+{
+  "id": "pr9769",
+  "pr": "9769",
+  "base": "a89df960fa623c0051badd27992f52bbfcf669a5",
+  "merged": "490c0cc7574a4f1eb1bf1c5ca6ccd00b36df61a4",
+  "b": "25015afffd33a0285db88600d7f0ed4d0c50ce38",
+  "p": "6cc8261245c7b0f3c7dcb20c37ec77d4492fc0af",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49410565819",
+  "attempt": "1",
+  "finished": "2026-12-15T06:04:13Z"
+}
