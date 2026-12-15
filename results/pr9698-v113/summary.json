@@ -1,0 +1,15 @@
+{
+  "id": "pr9698-v113",
+  "pr": "9698",
+  "base": "de11be7a2533cd38e23e9bb993066ee30c0aee8e",
+  "merged": "3ef9b06b19cbefc8d565de9f0c8724c0160c457f",
+  "b": "a68c0e6c43f0552d7800f30b530dfe005a2df44f",
+  "p": "b412a8be63419024ba1a6a75116391740a81bbbf",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49584543382",
+  "attempt": "1",
+  "finished": "2026-12-15T18:37:22Z"
+}

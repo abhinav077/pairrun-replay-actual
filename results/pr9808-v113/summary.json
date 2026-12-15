@@ -1,0 +1,15 @@
+{
+  "id": "pr9808-v113",
+  "pr": "9808",
+  "base": "d02d25cb0d96ce19da52b2adaaa9c98c75fa8e53",
+  "merged": "ae9709ed4427d602589753190e36f7fbdc560dec",
+  "b": "24d8a009ee7bc3ca8cff92bd954b3995c232f906",
+  "p": "ceccfe5d0099e2c9c9b3cb0145865970a7e34939",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "run": "49584543382",
+  "attempt": "1",
+  "finished": "2026-12-15T18:26:15Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pr9404-v113",
+  "pr": "9404",
+  "base": "e765982b1a8ff1cd3f8e0823fa6b7df8dc26ed36",
+  "merged": "d3cb760cd1e12d47b2e9a331c77787fcff831597",
+  "b": "04eae7131bfcf1572fe7124642be9da0e1360c08",
+  "p": "c6369c309621d816bfaa2629705eb7355a96df8f",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "run": "49584543382",
+  "attempt": "1",
+  "finished": "2026-12-15T18:23:01Z"
+}

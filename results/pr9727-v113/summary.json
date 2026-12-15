@@ -1,0 +1,15 @@
+{
+  "id": "pr9727-v113",
+  "pr": "9727",
+  "base": "6445bab744e4abfbb5e6facc2ab4261bff8195e0",
+  "merged": "87c486704c96279ca99399aafd5fa9ac4490d14b",
+  "b": "266c00d45496f6557fd0ca5d06748c75b10126e3",
+  "p": "689aec4b673aa83dce2b35202b10b04b6de89a76",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49584543382",
+  "attempt": "1",
+  "finished": "2026-12-15T19:48:43Z"
+}
