@@ -1,0 +1,15 @@
+{
+  "id": "pr9872-v112",
+  "pr": "9872",
+  "base": "34fd89661c99cc81747883f3fb4659f43516cae3",
+  "merged": "df5515fa846e2a124934c637c617d557ee07b242",
+  "b": "e9ba174dbbb9924e565f9850acc60387d49796cd",
+  "p": "37cc89d16fb49155de3329e98c5f5c35f18121d1",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "49513384392",
+  "attempt": "2",
+  "finished": "2026-12-15T12:04:19Z"
+}

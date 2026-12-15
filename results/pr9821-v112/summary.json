@@ -1,0 +1,15 @@
+{
+  "id": "pr9821-v112",
+  "pr": "9821",
+  "base": "38c60ce8b048033102520ce3a73d4b480ae9ea5c",
+  "merged": "a489ead8a01704c31ecb315f7118caa3df68b803",
+  "b": "64b8b99de769c3406ecca0731afed56e7e7798af",
+  "p": "e3733059b7ddc275dd26b270361783312adb6610",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "49513384392",
+  "attempt": "2",
+  "finished": "2026-12-15T12:05:25Z"
+}

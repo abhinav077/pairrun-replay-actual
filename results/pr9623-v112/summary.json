@@ -1,0 +1,15 @@
+{
+  "id": "pr9623-v112",
+  "pr": "9623",
+  "base": "7427ff5cdc791b3865cf9ed1ae02332e8d5aeedf",
+  "merged": "3b618b198b2947bf6c2e63a2aed623f24b6d63a2",
+  "b": "1db97c0992762193e616f3fbbb3f7ca28b30a003",
+  "p": "a4d90126d285403d5bff790f28b3e7d2e967dcb5",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "run": "49513384392",
+  "attempt": "2",
+  "finished": "2026-12-15T14:08:34Z"
+}
